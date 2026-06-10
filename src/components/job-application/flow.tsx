@@ -70,7 +70,7 @@ export const flow: Flow<Schema> = [
             phone: [values.phone, []],
             location: [values.location, []],
           }),
-          render: ({ fields, values, onNext, onJump }) => ({
+          render: ({ fields, values, next, jump }) => ({
             step: {
               type: "form",
               step: 0,
@@ -137,8 +137,8 @@ export const flow: Flow<Schema> = [
                   next: "Continue",
                   edit: "Save & review",
                 }}
-                onNext={onNext}
-                onJump={onJump}
+                onNext={next}
+                onJump={jump}
                 prevId={null}
                 edit={values.edit}
               />
@@ -159,7 +159,7 @@ export const flow: Flow<Schema> = [
             experience: [values.experience, []],
             linkedin: [values.linkedin, []],
           }),
-          render: ({ fields, values, onNext, onJump }) => ({
+          render: ({ fields, values, next, jump }) => ({
             step: {
               type: "form",
               step: 1,
@@ -229,8 +229,8 @@ export const flow: Flow<Schema> = [
                   next: "Continue",
                   edit: "Save & review",
                 }}
-                onNext={onNext}
-                onJump={onJump}
+                onNext={next}
+                onJump={jump}
                 prevId="personal"
                 edit={values.edit}
               />
@@ -249,7 +249,7 @@ export const flow: Flow<Schema> = [
             skills: [values.skills, []],
             stack: [values.stack, []],
           }),
-          render: ({ fields, values, onNext, onJump }) => ({
+          render: ({ fields, values, next, jump }) => ({
             step: {
               type: "form",
               step: 2,
@@ -292,8 +292,8 @@ export const flow: Flow<Schema> = [
                   next: "Continue",
                   edit: "Save & review",
                 }}
-                onNext={onNext}
-                onJump={onJump}
+                onNext={next}
+                onJump={jump}
                 prevId="experience"
                 edit={values.edit}
               />
@@ -312,7 +312,7 @@ export const flow: Flow<Schema> = [
             coverLetter: [values.coverLetter, []],
             resume: [values.resume, []],
           }),
-          render: ({ fields, values, onNext, onJump }) => ({
+          render: ({ fields, values, next, jump }) => ({
             step: {
               type: "form",
               step: 3,
@@ -352,8 +352,8 @@ export const flow: Flow<Schema> = [
                   next: "Continue",
                   edit: "Save & review",
                 }}
-                onNext={onNext}
-                onJump={onJump}
+                onNext={next}
+                onJump={jump}
                 prevId="skills"
                 edit={values.edit}
               />
@@ -374,7 +374,7 @@ export const flow: Flow<Schema> = [
       at: {
         form: {
           fields: () => ({}),
-          render: ({ values, params, onNext, onJump }) => ({
+          render: ({ values, params, next, jump }) => ({
             step: {
               type: "review",
             },
@@ -436,8 +436,8 @@ export const flow: Flow<Schema> = [
                   },
                 ]}
                 button="Submit application"
-                onNext={onNext}
-                onJump={onJump}
+                onNext={next}
+                onJump={jump}
                 status={params.status}
               />
             ),
