@@ -137,9 +137,9 @@ export const flow: Flow<Schema> = [
                   next: "Continue",
                   edit: "Save & review",
                 }}
-                onNext={next}
-                onJump={jump}
-                prevId={null}
+                next={next}
+                jump={jump}
+                prev={null}
                 edit={values.edit}
               />
             ),
@@ -229,9 +229,9 @@ export const flow: Flow<Schema> = [
                   next: "Continue",
                   edit: "Save & review",
                 }}
-                onNext={next}
-                onJump={jump}
-                prevId="personal"
+                next={next}
+                jump={jump}
+                prev="personal"
                 edit={values.edit}
               />
             ),
@@ -292,9 +292,9 @@ export const flow: Flow<Schema> = [
                   next: "Continue",
                   edit: "Save & review",
                 }}
-                onNext={next}
-                onJump={jump}
-                prevId="experience"
+                next={next}
+                jump={jump}
+                prev="experience"
                 edit={values.edit}
               />
             ),
@@ -352,9 +352,9 @@ export const flow: Flow<Schema> = [
                   next: "Continue",
                   edit: "Save & review",
                 }}
-                onNext={next}
-                onJump={jump}
-                prevId="skills"
+                next={next}
+                jump={jump}
+                prev="skills"
                 edit={values.edit}
               />
             ),
@@ -436,8 +436,8 @@ export const flow: Flow<Schema> = [
                   },
                 ]}
                 button="Submit application"
-                onNext={next}
-                onJump={jump}
+                next={next}
+                jump={jump}
                 status={params.status}
               />
             ),

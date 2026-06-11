@@ -19,9 +19,9 @@ interface FormProps<T extends FieldValues> {
     next: string;
     edit: string;
   };
-  onNext: Next<T>;
-  onJump: Jump<T>;
-  prevId: string | null;
+  next: Next<T>;
+  jump: Jump<T>;
+  prev: string | null;
   edit: boolean;
 }
 
@@ -32,9 +32,9 @@ export function Form<T extends FieldValues>({
   message,
   content,
   buttons,
-  onNext,
-  onJump,
-  prevId,
+  next,
+  jump,
+  prev,
   edit,
 }: FormProps<T>) {
   const form = useForm({ defaultValues, resolver });
@@ -43,8 +43,8 @@ export function Form<T extends FieldValues>({
       noValidate
       autoComplete="off"
       onSubmit={form.handleSubmit((fields) => {
-        if (edit) onJump("review", fields);
-        else onNext(fields);
+        if (edit) jump("review", fields);
+        else next(fields);
       })}
       className="@container flex min-h-0 flex-1 flex-col"
     >
@@ -69,7 +69,7 @@ export function Form<T extends FieldValues>({
             {buttons.back && !edit && (
               <button
                 type="button"
-                onClick={() => onJump(prevId, form.getValues())}
+                onClick={() => jump(prev, form.getValues())}
                 className="inline-flex items-center gap-2 rounded text-sm font-medium text-gray-400 transition-colors outline-none hover:text-gray-700 focus-visible:ring-2 focus-visible:ring-gray-400/50 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:text-gray-400"
               >
                 <ArrowLeftIcon className="size-3.5" /> {buttons.back}
