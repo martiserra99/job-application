@@ -327,7 +327,7 @@ export const flow: Flow<Schema> = [
                     coverLetter: z
                       .string()
                       .nonempty("Please write a cover letter")
-                      .min(50, "Cover letter must be at least 50 characters"),
+                      .min(5, "Cover letter must be at least 5 characters"),
                     resume: z.file().nullable(),
                   }),
                 )}

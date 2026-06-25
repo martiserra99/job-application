@@ -26,7 +26,7 @@ const circleVariants = cva(
       state: {
         done: "border border-emerald-500 bg-emerald-500 text-white",
         active: "border border-gray-950 bg-gray-950 text-white",
-        pending: "border border-gray-200 bg-white text-gray-300",
+        pending: "border border-gray-300 bg-white text-gray-400",
       },
     },
   },
@@ -39,7 +39,7 @@ const labelVariants = cva(
       state: {
         active: "text-gray-900",
         done: "text-emerald-500",
-        pending: "text-gray-300",
+        pending: "text-gray-400",
       },
     },
   },
